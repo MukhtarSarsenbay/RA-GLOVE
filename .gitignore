@@ -1,0 +1,15 @@
+# Generated output files
+outputs/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments if created inside this folder
+venv/
+.venv/
+
+# Local/editor metadata
+.DS_Store
+Thumbs.db
